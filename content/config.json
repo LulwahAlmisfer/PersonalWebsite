@@ -18,7 +18,11 @@
     },
     {
       "label": "Resume",
-      "path": "/Resume"
+      "path": "/cv"
+    },
+    {
+      "label": "Book a session",
+      "path": "/book"
     }
   
   ],
